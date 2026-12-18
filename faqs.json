@@ -1,0 +1,82 @@
+[
+  {
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping takes 3-5 business days. Express shipping takes 1-2 business days.",
+    "keywords": "delivery time days arrive when will it arrive dispatch"
+  },
+  {
+    "question": "How much does shipping cost?",
+    "answer": "Shipping is free on orders above ₹499. For smaller orders, a flat shipping fee of ₹49 applies.",
+    "keywords": "delivery charge fee free shipping price postage"
+  },
+  {
+    "question": "Do you ship internationally?",
+    "answer": "Yes, we deliver to more than 40 countries. International orders take 7-14 business days, and customs fees are paid by the buyer.",
+    "keywords": "abroad overseas worldwide foreign other countries international delivery send outside"
+  },
+  {
+    "question": "How can I track my order?",
+    "answer": "Once your order ships, we email you a tracking link. You can also track it any time from the My Orders page.",
+    "keywords": "where is my parcel package status location courier tracking number"
+  },
+  {
+    "question": "What is your return policy?",
+    "answer": "You can return unused items in their original packaging within 30 days of delivery for a full refund.",
+    "keywords": "send back exchange money back not satisfied policy"
+  },
+  {
+    "question": "How do I return an item?",
+    "answer": "Go to My Orders, select the item, click Request Return, and print the return label. Then hand the parcel to the courier.",
+    "keywords": "send back product return label courier pickup"
+  },
+  {
+    "question": "How long do refunds take?",
+    "answer": "Refunds are processed within 5-7 business days after we receive your returned item.",
+    "keywords": "money back refund time when will i get my money reimbursement"
+  },
+  {
+    "question": "Which payment methods do you accept?",
+    "answer": "We accept credit and debit cards, UPI, net banking, PayPal, and cash on delivery in selected areas.",
+    "keywords": "pay card upi paypal cod cash on delivery net banking gpay"
+  },
+  {
+    "question": "Can I cancel my order?",
+    "answer": "Yes. You can cancel from the My Orders page within 1 hour of placing the order. After it ships, you can return it instead.",
+    "keywords": "cancel stop order undo purchase"
+  },
+  {
+    "question": "How do I change my delivery address?",
+    "answer": "Before your order ships, open My Orders and click Edit Address. If it has already shipped, contact customer support.",
+    "keywords": "edit address wrong address update location move"
+  },
+  {
+    "question": "I forgot my password. How do I reset it?",
+    "answer": "Click Forgot Password on the login page, enter your email, and we will send you a link to set a new password.",
+    "keywords": "login sign in cannot access account locked password reset"
+  },
+  {
+    "question": "How do I contact customer support?",
+    "answer": "Email us at support@shopeasy.example or use the live chat, available Monday to Saturday, 9 AM to 6 PM.",
+    "keywords": "help phone email chat talk to someone complaint support number"
+  },
+  {
+    "question": "Do you offer discounts or coupon codes?",
+    "answer": "Yes. Sign up for our newsletter to get 10% off your first order, and watch for seasonal sales and festival offers.",
+    "keywords": "offer sale promo coupon code deal discount voucher cheaper"
+  },
+  {
+    "question": "Is my payment information secure?",
+    "answer": "Yes. All payments are encrypted, and we never store your full card details.",
+    "keywords": "safe security privacy card details protected fraud"
+  },
+  {
+    "question": "What if my item arrives damaged?",
+    "answer": "Contact support within 48 hours of delivery with photos of the damage. We will send a free replacement or give you a refund.",
+    "keywords": "broken damaged defective faulty wrong item replacement"
+  },
+  {
+    "question": "Is there a warranty on electronics?",
+    "answer": "Yes. All electronics come with a 1-year manufacturer warranty. Keep your invoice as proof of purchase.",
+    "keywords": "guarantee warranty repair phone laptop gadget electronics"
+  }
+]
